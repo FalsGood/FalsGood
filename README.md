@@ -1,6 +1,6 @@
 ### Halo, saya Naufal Aziz Nabigh Siagian 👋
 
-**Aspiring DevOps Engineer | Full-Stack Web & IoT Developer**
+**Aspiring DevOps Engineer | Full-Stack Web**
 
 Saya fokus membangun infrastruktur server yang andal, otomatisasi *deployment*, serta aplikasi web dan sistem IoT yang fungsional. Saat ini mendalami administrasi sistem Linux, kontainerisasi, arsitektur jaringan, dan pengembangan aplikasi modern berbasis *cloud*.
 
