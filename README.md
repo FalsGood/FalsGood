@@ -52,8 +52,7 @@ Saya fokus membangun infrastruktur server yang andal, otomatisasi *deployment*, 
 ### 📊 Aktivitas GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=FalsGood&show_icons=true&theme=tokyonight&hide_border=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FalsGood&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=FalsGood&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
