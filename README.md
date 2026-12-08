@@ -60,4 +60,5 @@ Saya fokus membangun infrastruktur server yang andal, otomatisasi *deployment*, 
 
 ### 📫 Terhubung dengan Saya
 
-[![LinkedIn](www.linkedin.com/in/naufal-aziz-nabigh-siagian-273753361)](
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/naufal-aziz-nabigh-siagian-273753361)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:siagiannaufal101@gmail.com)
